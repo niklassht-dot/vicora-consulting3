@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicora Consulting | KI macht Bauvorhaben profitabler</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #0A1128; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .text-gold { color: #F5C200; }
+        .bg-gold { background-color: #F5C200; }
+        .bg-navy { background-color: #0A1128; }
+        .border-gold { border-color: #F5C200; }
+
+        /* Gold underline decoration */
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 48px;
+            height: 3px;
+            background-color: #F5C200;
+            margin-top: 12px;
+        }
+
+        /* Card hover */
+        .img-card img { transition: transform 0.6s ease; }
+        .img-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gold rounded flex items-center justify-center font-bold text-[#0A1128] text-sm leading-none">VC</div>
+                <span class="font-semibold text-sm tracking-tight text-[#0A1128]">VICORA <span class="font-light">CONSULTING</span></span>
+            </a>
+            <!-- Links -->
+            <div class="hidden md:flex items-center gap-8 text-sm text-[#0A1128]/70 font-medium">
+                <a href="#" class="hover:text-[#0A1128] transition-colors">Startseite</a>
+                <a href="#loesungen" class="hover:text-[#0A1128] transition-colors">LV-Analyse</a>
+                <a href="#baujurist" class="hover:text-[#0A1128] transition-colors">Digitaler Baujurist</a>
+                <a href="#" class="hover:text-[#0A1128] transition-colors">Referenzen</a>
+                <a href="#" class="hover:text-[#0A1128] transition-colors">Vorteile</a>
+            </div>
+            <!-- CTA + Hamburger -->
+            <div class="flex items-center gap-3">
+                <a href="#kontakt" class="hidden md:block border border-[#0A1128] text-[#0A1128] text-sm font-semibold px-5 py-2 rounded hover:bg-[#0A1128] hover:text-white transition-all">
+                    Anfrage
+                </a>
+                <button id="menu-toggle3" class="md:hidden p-2 rounded border border-gray-200">
+                    <svg id="icon-open3" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg id="icon-close3" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu3" class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-6 space-y-4">
+            <a href="#" class="block text-[#0A1128]/70 hover:text-[#0A1128] text-base font-medium py-1">Startseite</a>
+            <a href="#loesungen" class="block text-[#0A1128]/70 hover:text-[#0A1128] text-base font-medium py-1">LV-Analyse</a>
+            <a href="#baujurist" class="block text-[#0A1128]/70 hover:text-[#0A1128] text-base font-medium py-1">Digitaler Baujurist</a>
+            <a href="#" class="block text-[#0A1128]/70 hover:text-[#0A1128] text-base font-medium py-1">Referenzen</a>
+            <a href="#" class="block text-[#0A1128]/70 hover:text-[#0A1128] text-base font-medium py-1">Vorteile</a>
+            <a href="#kontakt" class="block w-full bg-[#0A1128] text-white px-5 py-3 rounded font-semibold text-sm text-center hover:bg-[#F5C200] hover:text-[#0A1128] transition-all">Kostenfreien Demotermin vereinbaren</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-24 lg:pt-0 min-h-screen grid lg:grid-cols-2">
+        <!-- Left: Text -->
+        <div class="flex flex-col justify-center px-8 lg:px-16 xl:px-24 py-20 lg:py-0">
+            <p class="text-gold text-xs font-semibold uppercase tracking-[0.2em] mb-6">
+                KI für das Bauwesen
+            </p>
+            <h1 class="font-serif text-5xl lg:text-6xl xl:text-7xl leading-[1.1] mb-8 text-[#0A1128]">
+                Mehr Gewinn<br>aus jedem<br><em>VOB-Projekt.</em>
+            </h1>
+            <p class="text-[#0A1128]/60 text-base lg:text-lg leading-relaxed max-w-sm mb-10">
+                Entdecken Sie, wie KI Ihre Kalkulation absichert und jeden Nachtrag auf der Baustelle sichtbar macht. Für 10–20% mehr Umsatz pro Projekt.
+            </p>
+            <div class="flex items-center gap-6 flex-wrap">
+                <a href="#kontakt" class="bg-[#0A1128] text-white text-sm font-semibold px-7 py-3.5 rounded hover:bg-[#F5C200] hover:text-[#0A1128] transition-all">
+                    Demotermin vereinbaren
+                </a>
+                <a href="#loesungen" class="flex items-center gap-2 text-sm font-medium text-[#0A1128]/60 hover:text-[#0A1128] transition-colors">
+                    <span class="w-8 h-8 rounded-full border border-[#0A1128]/20 flex items-center justify-center text-xs">▶</span>
+                    Lösungen ansehen
+                </a>
+            </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="relative hidden lg:block">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=1200"
+                 alt="Baustelle" class="w-full h-full object-cover" />
+            <!-- Dark overlay -->
+            <div class="absolute inset-0 bg-gradient-to-l from-transparent to-[#0A1128]/20"></div>
+            <!-- Quote card -->
+            <div class="absolute bottom-12 left-[-40px] bg-white rounded-2xl shadow-2xl p-6 max-w-[260px]">
+                <p class="text-sm leading-relaxed text-[#0A1128]/80 italic mb-3">
+                    „Endlich verstehen wir unser LV bevor wir kalkulieren. Das ist ein Gamechanger."
+                </p>
+                <p class="text-xs font-bold text-[#0A1128]/40 uppercase tracking-widest">— Vicora Kunde</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="py-20 bg-[#f9f9f9] border-y border-gray-100">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="text-3xl mb-4">📈</div>
+                <h3 class="font-semibold text-base mb-2">10–20% mehr Umsatz</h3>
+                <p class="text-sm text-[#0A1128]/50 leading-relaxed">Kein Nachtrag geht verloren. Wir sichern jede abrechenbare Leistung – von der Kalkulation bis zur Schlussrechnung.</p>
+            </div>
+            <div>
+                <div class="text-3xl mb-4">🔇</div>
+                <h3 class="font-semibold text-base mb-2">100% VOB-konform</h3>
+                <p class="text-sm text-[#0A1128]/50 leading-relaxed">Alle Auswertungen und Anzeigen sind sauber begründet und rechtssicher – sofort einsetzbar auf der Baustelle.</p>
+            </div>
+            <div>
+                <div class="text-3xl mb-4">⚓</div>
+                <h3 class="font-semibold text-base mb-2">KI-gestützt</h3>
+                <p class="text-sm text-[#0A1128]/50 leading-relaxed">Pionierarbeit im Bauwesen. Unsere KI kennt die VOB bis ins Detail und arbeitet schneller als jedes Handbuch.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="loesungen" class="py-24 px-6 lg:px-10 max-w-7xl mx-auto">
+        <h2 class="font-serif text-4xl section-title mb-12">Unsere Lösungen</h2>
+
+        <!-- Grid Row 1 -->
+        <div class="grid md:grid-cols-3 gap-4 mb-4">
+            <!-- Large card: LV-Analyse -->
+            <div class="img-card md:col-span-2 relative rounded-2xl overflow-hidden aspect-[16/9] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=1200"
+                     alt="LV-Analyse" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A1128]/80 via-[#0A1128]/20 to-transparent"></div>
+                <div class="absolute top-5 left-5">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-white/70 bg-white/10 backdrop-blur px-3 py-1 rounded-full">
+                        KI-Analyse
+                    </span>
+                </div>
+                <div class="absolute bottom-6 left-6 right-6 text-white">
+                    <h3 class="font-serif text-2xl mb-1">KI-gestützte LV-Analyse</h3>
+                    <p class="text-white/60 text-sm">Risiken, Lücken und Potenziale erkennen – bevor Sie kalkulieren.</p>
+                </div>
+            </div>
+
+            <!-- Small card: Baujurist -->
+            <div id="baujurist" class="img-card relative rounded-2xl overflow-hidden aspect-[4/5] md:aspect-auto cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&q=80&w=600"
+                     alt="Digitaler Baujurist" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A1128]/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-5 right-5 text-white">
+                    <h3 class="font-serif text-xl">Digitaler Baujurist</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Row 2 -->
+        <div class="grid md:grid-cols-3 gap-4">
+            <!-- Small card: image -->
+            <div class="img-card relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=600"
+                     alt="Baustelle" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A1128]/70 via-transparent to-transparent"></div>
+                <div class="absolute bottom-5 left-5 text-white">
+                    <h3 class="font-serif text-xl">VOB-Nachträge</h3>
+                </div>
+            </div>
+
+            <!-- Wide card: Individuelle Beratung -->
+            <div class="md:col-span-2 bg-[#EBF3FB] rounded-2xl p-8 lg:p-10 flex flex-col justify-center">
+                <h3 class="font-serif text-2xl mb-4">Individuelle Beratung</h3>
+                <p class="text-[#0A1128]/60 text-sm leading-relaxed mb-8 max-w-sm">
+                    Buchen Sie Ihren eigenen Analyse-Workshop inklusive Experten-Review und strukturiertem Übergabe-Paket für die Projektleitung.
+                </p>
+                <div>
+                    <a href="#kontakt" class="border border-[#0A1128] text-[#0A1128] text-sm font-semibold px-6 py-3 rounded inline-block hover:bg-[#0A1128] hover:text-white transition-all">
+                        Jetzt anfragen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Benefits Section -->
+    <section class="py-24 bg-navy">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
+            <!-- Left: numbered list -->
+            <div>
+                <h2 class="font-serif text-4xl lg:text-5xl text-white leading-tight mb-14">
+                    Ein Gewinn für<br>jedes Projekt.
+                </h2>
+                <div class="space-y-10">
+                    <div class="flex gap-6">
+                        <span class="text-gold text-xs font-bold tracking-widest mt-1 flex-shrink-0">01</span>
+                        <div>
+                            <h4 class="text-white font-semibold mb-2">Risikominimierung</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Unwirksamkeiten, riskante Klauseln und VOB-Verstöße werden systematisch erkannt – bevor sie zur Kostenfalle werden.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="text-gold text-xs font-bold tracking-widest mt-1 flex-shrink-0">02</span>
+                        <div>
+                            <h4 class="text-white font-semibold mb-2">Nachtragsoptimierung</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Jede abrechenbare Leistung wird sauber dokumentiert. Vom Berliner Buffet bis zum 5-Gänge-Menü – alles ist möglich.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="text-gold text-xs font-bold tracking-widest mt-1 flex-shrink-0">03</span>
+                        <div>
+                            <h4 class="text-white font-semibold mb-2">Barrierefreie Abrechnung</h4>
+                            <p class="text-white/50 text-sm leading-relaxed">Unsere Lösungen sind direkt auf dem Handy verfügbar – für jeden auf der Baustelle, jederzeit einsatzbereit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: image -->
+            <div class="relative">
+                <div class="rounded-[32px] overflow-hidden aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=900"
+                         alt="Bauprojekt" class="w-full h-full object-cover" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Logos -->
+    <section class="py-16 border-b border-gray-100">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <p class="text-xs uppercase tracking-[0.2em] text-[#0A1128]/30 font-semibold mb-8">Vertrauen von führenden Unternehmen</p>
+            <div class="flex flex-wrap justify-center items-center gap-10 md:gap-16 opacity-40">
+                <span class="font-bold text-xl">KSG</span>
+                <span class="font-bold text-xl">Pretzer</span>
+                <span class="font-bold text-xl">Triesch</span>
+                <span class="font-bold text-xl">RBA</span>
+                <span class="font-bold text-xl">CA</span>
+                <span class="font-bold text-xl">IAU</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt Formular -->
+    <section id="kontakt" class="py-24 bg-[#f9f9f9] border-t border-gray-100">
+        <div class="max-w-3xl mx-auto px-6 lg:px-10">
+            <div class="mb-12">
+                <p class="text-[#F5C200] text-xs font-semibold uppercase tracking-[0.2em] mb-3">Kontakt</p>
+                <h2 class="font-serif text-4xl mb-4">Demotermin vereinbaren</h2>
+                <p class="text-[#0A1128]/50">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+            </div>
+            <form id="form3" class="space-y-5" onsubmit="submitForm(event,'form3','success3')">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Name *</label>
+                        <input type="text" required placeholder="Max Mustermann" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Unternehmen *</label>
+                        <input type="text" required placeholder="Musterbau GmbH" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">E-Mail *</label>
+                        <input type="email" required placeholder="max@musterbau.de" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Telefon</label>
+                        <input type="tel" placeholder="+49 89 123456" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-1.5">Nachricht</label>
+                    <textarea rows="4" placeholder="Womit können wir Ihnen helfen?" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-[#0A1128] transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[#0A1128] text-white py-4 rounded-lg font-semibold text-sm hover:bg-[#F5C200] hover:text-[#0A1128] transition-all">
+                    Jetzt Demotermin anfragen →
+                </button>
+            </form>
+            <div id="success3" class="hidden text-center py-12">
+                <div class="text-5xl mb-4">✅</div>
+                <h3 class="font-serif text-3xl mb-2">Vielen Dank!</h3>
+                <p class="text-[#0A1128]/50">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-16 pb-6 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="grid md:grid-cols-3 gap-12 pb-12 border-b border-gray-100">
+                <!-- Col 1: Brand -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-7 h-7 bg-gold rounded flex items-center justify-center font-bold text-[#0A1128] text-xs">VC</div>
+                        <span class="font-semibold text-sm tracking-tight">VICORA <span class="font-light">CONSULTING</span></span>
+                    </div>
+                    <p class="text-sm text-[#0A1128]/50 leading-relaxed mb-6 max-w-xs">
+                        Wir freuen uns darauf, Sie an Bord zu begrüßen. Kontaktieren Sie uns für individuelle Anfragen oder Buchungen.
+                    </p>
+                    <a href="mailto:info@vicora-consulting.de" class="w-9 h-9 border border-gray-200 rounded-full flex items-center justify-center text-[#0A1128]/40 hover:border-[#0A1128] hover:text-[#0A1128] transition-all">
+                        ✉
+                    </a>
+                </div>
+
+                <!-- Col 2: Standort -->
+                <div>
+                    <p class="text-[10px] uppercase font-bold tracking-[0.2em] text-[#0A1128]/30 mb-4">Standort</p>
+                    <p class="text-sm text-[#0A1128]/70 leading-relaxed">
+                        Rudolf Diesel Straße 11<br>
+                        82205 Gilching<br>
+                        Deutschland
+                    </p>
+                </div>
+
+                <!-- Col 3: Kontakt -->
+                <div>
+                    <p class="text-[10px] uppercase font-bold tracking-[0.2em] text-[#0A1128]/30 mb-4">Kontakt</p>
+                    <p class="text-sm text-[#0A1128]/70 leading-relaxed">
+                        +49 8152 9299864<br>
+                        info@vicora-consulting.de
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-[#0A1128]/30 text-xs">
+                <span>© 2026 Savkovic&Quester GbR — Vicora Consulting</span>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-[#0A1128]/60 transition-colors">Impressum</a>
+                    <a href="#" class="hover:text-[#0A1128]/60 transition-colors">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function submitForm(e, formId, successId) {
+            e.preventDefault();
+            document.getElementById(formId).classList.add('hidden');
+            document.getElementById(successId).classList.remove('hidden');
+        }
+        const toggle3 = document.getElementById('menu-toggle3');
+        const menu3 = document.getElementById('mobile-menu3');
+        const iconOpen = document.getElementById('icon-open3');
+        const iconClose = document.getElementById('icon-close3');
+        toggle3.addEventListener('click', () => {
+            menu3.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+        menu3.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            menu3.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+        }));
+    </script>
+</body>
+</html>
